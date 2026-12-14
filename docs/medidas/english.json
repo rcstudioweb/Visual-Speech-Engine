@@ -1,0 +1,326 @@
+{
+  "fast": {
+    "profile": "fast",
+    "language": "en",
+    "split": "test",
+    "clips": 100,
+    "models": [
+      "Auto-AVSR INT8"
+    ],
+    "lm_requested": false,
+    "segments": 100,
+    "unreadable": 0,
+    "peak_rss_MiB": 625,
+    "seconds": 215.2,
+    "wall_s": 9.65,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 234,
+      "words": 693,
+      "WER": 0.33766,
+      "char_errors": 771,
+      "chars": 3494,
+      "CER": 0.22066,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 234,
+      "words": 693,
+      "WER": 0.33766,
+      "char_errors": 771,
+      "chars": 3494,
+      "CER": 0.22066,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 234,
+      "words": 693,
+      "WER": 0.33766,
+      "char_errors": 771,
+      "chars": 3494,
+      "CER": 0.22066,
+      "abstain": 0
+    },
+    "exact": 21,
+    "agreement": {
+      "same": {
+        "n": 100,
+        "exact": 21
+      },
+      "different": {
+        "n": 0,
+        "exact": 0
+      }
+    }
+  },
+  "balanced": {
+    "profile": "balanced",
+    "language": "en",
+    "split": "test",
+    "clips": 100,
+    "models": [
+      "Auto-AVSR FP32"
+    ],
+    "lm_requested": false,
+    "segments": 100,
+    "unreadable": 0,
+    "peak_rss_MiB": 2418,
+    "seconds": 215.2,
+    "wall_s": 69.595,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 237,
+      "words": 693,
+      "WER": 0.34199,
+      "char_errors": 790,
+      "chars": 3494,
+      "CER": 0.2261,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 176,
+      "words": 693,
+      "WER": 0.25397,
+      "char_errors": 591,
+      "chars": 3494,
+      "CER": 0.16915,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 176,
+      "words": 693,
+      "WER": 0.25397,
+      "char_errors": 591,
+      "chars": 3494,
+      "CER": 0.16915,
+      "abstain": 0
+    },
+    "exact": 36,
+    "agreement": {
+      "same": {
+        "n": 31,
+        "exact": 19
+      },
+      "different": {
+        "n": 69,
+        "exact": 17
+      }
+    }
+  },
+  "max": {
+    "profile": "max",
+    "language": "en",
+    "split": "test",
+    "clips": 100,
+    "models": [
+      "Auto-AVSR FP32"
+    ],
+    "lm_requested": false,
+    "segments": 100,
+    "unreadable": 0,
+    "peak_rss_MiB": 2336,
+    "seconds": 215.2,
+    "wall_s": 110.725,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 237,
+      "words": 693,
+      "WER": 0.34199,
+      "char_errors": 790,
+      "chars": 3494,
+      "CER": 0.2261,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 177,
+      "words": 693,
+      "WER": 0.25541,
+      "char_errors": 594,
+      "chars": 3494,
+      "CER": 0.17001,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 177,
+      "words": 693,
+      "WER": 0.25541,
+      "char_errors": 594,
+      "chars": 3494,
+      "CER": 0.17001,
+      "abstain": 0
+    },
+    "exact": 36,
+    "agreement": {
+      "same": {
+        "n": 32,
+        "exact": 19
+      },
+      "different": {
+        "n": 68,
+        "exact": 17
+      }
+    }
+  },
+  "extra-fast": {
+    "profile": "fast",
+    "language": "en",
+    "split": "holdout",
+    "clips": 200,
+    "models": [
+      "Auto-AVSR INT8"
+    ],
+    "lm_requested": false,
+    "segments": 200,
+    "unreadable": 1,
+    "peak_rss_MiB": 724,
+    "seconds": 455.4,
+    "wall_s": 18.006,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 424,
+      "words": 1481,
+      "WER": 0.28629,
+      "char_errors": 1408,
+      "chars": 7443,
+      "CER": 0.18917,
+      "abstain": 1
+    },
+    "visual": {
+      "word_errors": 424,
+      "words": 1481,
+      "WER": 0.28629,
+      "char_errors": 1408,
+      "chars": 7443,
+      "CER": 0.18917,
+      "abstain": 1
+    },
+    "text": {
+      "word_errors": 424,
+      "words": 1481,
+      "WER": 0.28629,
+      "char_errors": 1408,
+      "chars": 7443,
+      "CER": 0.18917,
+      "abstain": 1
+    },
+    "exact": 48,
+    "agreement": {
+      "same": {
+        "n": 200,
+        "exact": 48
+      },
+      "different": {
+        "n": 0,
+        "exact": 0
+      }
+    }
+  },
+  "extra-balanced": {
+    "profile": "balanced",
+    "language": "en",
+    "split": "holdout",
+    "clips": 200,
+    "models": [
+      "Auto-AVSR FP32"
+    ],
+    "lm_requested": false,
+    "segments": 200,
+    "unreadable": 1,
+    "peak_rss_MiB": 2476,
+    "seconds": 455.4,
+    "wall_s": 136.53,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 428,
+      "words": 1481,
+      "WER": 0.28899,
+      "char_errors": 1412,
+      "chars": 7443,
+      "CER": 0.18971,
+      "abstain": 1
+    },
+    "visual": {
+      "word_errors": 357,
+      "words": 1481,
+      "WER": 0.24105,
+      "char_errors": 1172,
+      "chars": 7443,
+      "CER": 0.15746,
+      "abstain": 1
+    },
+    "text": {
+      "word_errors": 357,
+      "words": 1481,
+      "WER": 0.24105,
+      "char_errors": 1172,
+      "chars": 7443,
+      "CER": 0.15746,
+      "abstain": 1
+    },
+    "exact": 83,
+    "agreement": {
+      "same": {
+        "n": 64,
+        "exact": 48
+      },
+      "different": {
+        "n": 136,
+        "exact": 35
+      }
+    }
+  },
+  "en-demo": {
+    "profile": "balanced",
+    "language": "en",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "Auto-AVSR FP32"
+    ],
+    "lm_requested": false,
+    "segments": 3,
+    "unreadable": 2,
+    "peak_rss_MiB": 2413,
+    "seconds": 8.44,
+    "wall_s": 12.196,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 7,
+      "words": 22,
+      "WER": 0.31818,
+      "char_errors": 43,
+      "chars": 122,
+      "CER": 0.35246,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 7,
+      "words": 22,
+      "WER": 0.31818,
+      "char_errors": 43,
+      "chars": 122,
+      "CER": 0.35246,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 7,
+      "words": 22,
+      "WER": 0.31818,
+      "char_errors": 43,
+      "chars": 122,
+      "CER": 0.35246,
+      "abstain": 0
+    },
+    "exact": 0,
+    "agreement": {
+      "same": {
+        "n": 1,
+        "exact": 0
+      },
+      "different": {
+        "n": 0,
+        "exact": 0
+      }
+    }
+  }
+}

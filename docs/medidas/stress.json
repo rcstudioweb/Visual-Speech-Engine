@@ -1,0 +1,385 @@
+{
+  "original": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1104,
+    "seconds": 6.32,
+    "wall_s": 14.161,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 10,
+      "words": 18,
+      "WER": 0.55556,
+      "char_errors": 29,
+      "chars": 97,
+      "CER": 0.29897,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 24,
+      "chars": 97,
+      "CER": 0.24742,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 24,
+      "chars": 97,
+      "CER": 0.24742,
+      "abstain": 0
+    }
+  },
+  "low_res": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1547,
+    "seconds": 6.36,
+    "wall_s": 11.655,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 12,
+      "words": 18,
+      "WER": 0.66667,
+      "char_errors": 29,
+      "chars": 97,
+      "CER": 0.29897,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 7,
+      "words": 18,
+      "WER": 0.38889,
+      "char_errors": 21,
+      "chars": 97,
+      "CER": 0.21649,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 7,
+      "words": 18,
+      "WER": 0.38889,
+      "char_errors": 23,
+      "chars": 97,
+      "CER": 0.23711,
+      "abstain": 0
+    }
+  },
+  "low_light": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1624,
+    "seconds": 6.36,
+    "wall_s": 11.09,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 12,
+      "words": 18,
+      "WER": 0.66667,
+      "char_errors": 42,
+      "chars": 97,
+      "CER": 0.43299,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 8,
+      "words": 18,
+      "WER": 0.44444,
+      "char_errors": 30,
+      "chars": 97,
+      "CER": 0.30928,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 24,
+      "chars": 97,
+      "CER": 0.24742,
+      "abstain": 0
+    }
+  },
+  "compressed": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1631,
+    "seconds": 6.36,
+    "wall_s": 11.641,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 72,
+      "chars": 97,
+      "CER": 0.74227,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 16,
+      "words": 18,
+      "WER": 0.88889,
+      "char_errors": 71,
+      "chars": 97,
+      "CER": 0.73196,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 17,
+      "words": 18,
+      "WER": 0.94444,
+      "char_errors": 71,
+      "chars": 97,
+      "CER": 0.73196,
+      "abstain": 0
+    }
+  },
+  "faster": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1611,
+    "seconds": 5.12,
+    "wall_s": 10.944,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 13,
+      "words": 18,
+      "WER": 0.72222,
+      "char_errors": 30,
+      "chars": 97,
+      "CER": 0.30928,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 9,
+      "words": 18,
+      "WER": 0.5,
+      "char_errors": 26,
+      "chars": 97,
+      "CER": 0.26804,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 19,
+      "chars": 97,
+      "CER": 0.19588,
+      "abstain": 0
+    }
+  },
+  "slower": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1631,
+    "seconds": 7.96,
+    "wall_s": 13.08,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 12,
+      "words": 18,
+      "WER": 0.66667,
+      "char_errors": 34,
+      "chars": 97,
+      "CER": 0.35052,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 25,
+      "chars": 97,
+      "CER": 0.25773,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 25,
+      "chars": 97,
+      "CER": 0.25773,
+      "abstain": 0
+    }
+  },
+  "occlusion": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [],
+    "lm_requested": true,
+    "segments": 4,
+    "unreadable": 4,
+    "peak_rss_MiB": 1253,
+    "seconds": 6.36,
+    "wall_s": 5.416,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 97,
+      "chars": 97,
+      "CER": 1.0,
+      "abstain": 1
+    },
+    "visual": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 97,
+      "chars": 97,
+      "CER": 1.0,
+      "abstain": 1
+    },
+    "text": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 97,
+      "chars": 97,
+      "CER": 1.0,
+      "abstain": 1
+    }
+  },
+  "perspective": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [
+      "CMU-MOSEAS PT"
+    ],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 0,
+    "peak_rss_MiB": 1697,
+    "seconds": 6.36,
+    "wall_s": 11.259,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 10,
+      "words": 18,
+      "WER": 0.55556,
+      "char_errors": 24,
+      "chars": 97,
+      "CER": 0.24742,
+      "abstain": 0
+    },
+    "visual": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 22,
+      "chars": 97,
+      "CER": 0.2268,
+      "abstain": 0
+    },
+    "text": {
+      "word_errors": 6,
+      "words": 18,
+      "WER": 0.33333,
+      "char_errors": 21,
+      "chars": 97,
+      "CER": 0.21649,
+      "abstain": 0
+    }
+  },
+  "frozen": {
+    "profile": "balanced",
+    "language": "pt",
+    "split": "dev",
+    "clips": 1,
+    "models": [],
+    "lm_requested": true,
+    "segments": 1,
+    "unreadable": 1,
+    "peak_rss_MiB": 1296,
+    "seconds": 3.0,
+    "wall_s": 5.476,
+    "vram_MiB": null,
+    "ctc": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 97,
+      "chars": 97,
+      "CER": 1.0,
+      "abstain": 1
+    },
+    "visual": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 97,
+      "chars": 97,
+      "CER": 1.0,
+      "abstain": 1
+    },
+    "text": {
+      "word_errors": 18,
+      "words": 18,
+      "WER": 1.0,
+      "char_errors": 97,
+      "chars": 97,
+      "CER": 1.0,
+      "abstain": 1
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# CPython 3.11/3.12. PyTorch 2.8.0 installed separately in install.py for CPU / CUDA.
+numpy==2.2.6
+opencv-contrib-python==5.1.0.95
+mediapipe==0.10.35
+onnxruntime==1.23.2
+imageio-ffmpeg==0.6.0
+fastapi==0.141.1
+starlette==1.6.0
+pydantic==2.13.4
+uvicorn==0.52.1
+psutil==7.2.2
+packaging==26.4
+six==1.17.0

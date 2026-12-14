@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Visual Speech · Leitura labial</title>
+    <link rel="icon" href="/ui/mark.svg" />
+    <link rel="stylesheet" href="/ui/style.css" />
+    <script src="/ui/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <img width="35" src="/ui/mark.svg" alt="" />Visual Speech
+          <small>ENGINE</small>
+        </div>
+        <nav>
+          <span class="health"><i></i><span id="health">Conectando</span></span
+          ><button class="ghost" id="about" data-icon="info">
+            Sobre os modelos
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <h1>Leitura labial</h1>
+        <button class="ghost" id="clear" data-icon="trash" hidden>
+          Apagar sessão
+        </button>
+      </div>
+      <div id="alert" class="notice" role="alert" hidden></div>
+      <div class="workspace">
+        <section class="viewer" aria-label="Vídeo">
+          <div class="stage" id="stage">
+            <div id="drop">
+              <div class="grid"></div>
+              <div class="corners"><b></b><b></b><b></b><b></b></div>
+              <div class="intro">
+                <svg
+                  viewBox="0 0 400 142"
+                  id="lips"
+                  role="img"
+                  aria-label="Contornos da região labial"
+                ></svg>
+                <h2>Arraste um vídeo aqui</h2>
+                <p>MP4, MOV, MKV, AVI ou WebM</p>
+                <button class="primary" id="pick" data-icon="upload">
+                  Selecionar vídeo
+                </button>
+              </div>
+            </div>
+            <input
+              type="file"
+              id="file"
+              accept="video/*,.mkv,.avi,.webm,.mov,.mp4"
+              hidden
+            />
+            <div id="film" hidden>
+              <video
+                muted
+                playsinline
+                preload="metadata"
+                id="video"
+                disablepictureinpicture
+              ></video>
+              <div id="overlay"></div>
+            </div>
+            <div class="stagetop">
+              <span class="tiny" id="fileTitle">MONITOR</span
+              ><span class="tiny quiet" data-icon="silent">SEM ÁUDIO</span>
+            </div>
+            <div id="wait" hidden>
+              <span id="waitlabel">Preparando o vídeo</span
+              ><progress id="prebar"></progress>
+            </div>
+            <div id="controls" hidden>
+              <button
+                id="play"
+                aria-label="Reproduzir"
+                data-icon="play"
+              ></button>
+              <span id="position">00:00</span
+              ><input
+                type="range"
+                min="0"
+                step="0.04"
+                value="0"
+                id="seek"
+                aria-label="Posição"
+              /><span id="total"></span>
+              <select id="speed" aria-label="Velocidade">
+                <option value=".25">¼×</option>
+                <option value=".5">½×</option>
+                <option value="1" selected>1×</option>
+              </select>
+            </div>
+          </div>
+          <div class="statusline" id="under">
+            <span data-icon="shield" id="private"
+              >Processado só neste computador</span
+            ><span id="meta">25 fps na análise</span>
+          </div>
+        </section>
+        <aside class="panel config">
+          <h2 data-icon="sliders">Configuração</h2>
+          <div class="field">
+            <label for="lang">Idioma da fala</label>
+            <select id="lang">
+              <option value="pt">Português · experimental</option>
+              <option value="en">Inglês</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="profile">Processamento</label>
+            <select id="profile">
+              <option value="auto">Automático</option>
+              <option value="fast">Rápido</option>
+              <option value="balanced">Equilibrado</option>
+              <option value="max">Busca ampliada</option>
+            </select>
+            <p id="modelInfo" class="hint"></p>
+          </div>
+          <div class="field">
+            <div class="labelrow">
+              <label for="from">Intervalo em segundos</label
+              ><button class="link" id="whole" disabled>Vídeo todo</button>
+            </div>
+            <div class="times">
+              <input
+                id="from"
+                type="number"
+                min="0"
+                step="0.04"
+                value="0"
+                disabled
+              /><span>até</span
+              ><input
+                aria-label="Fim em segundos"
+                id="to"
+                type="number"
+                min="0"
+                step="0.04"
+                disabled
+                placeholder="Fim"
+              />
+            </div>
+            <div id="marks" class="labelrow" hidden>
+              <button class="link" id="markstart">Marcar início</button
+              ><button class="link" id="markend">Marcar fim</button>
+            </div>
+          </div>
+          <div id="person" hidden>
+            <span id="who"></span
+            ><button class="link" id="choose">Selecionar rosto</button>
+          </div>
+          <label class="check" id="lmrow"
+            ><input id="lm" type="checkbox" />Reordenar hipóteses em
+            português</label
+          >
+          <button class="primary" id="run" data-icon="scan" disabled>
+            Analisar vídeo
+          </button>
+        </aside>
+      </div>
+      <div class="panel activejob" id="progress" hidden>
+        <div>
+          <strong id="step" role="status"></strong
+          ><span class="hint" id="timing"></span
+          ><button id="cancel" class="ghost">Cancelar</button>
+        </div>
+        <progress id="bar" max="1"></progress>
+      </div>
+      <section class="panel results">
+        <div class="resulthead">
+          <h2 data-icon="lines">Transcrição <span id="count" hidden></span></h2>
+          <div class="actions">
+            <button id="save" class="ghost" data-icon="download" disabled>
+              Exportar
+            </button>
+            <div id="menu" hidden>
+              <button>TXT</button><button>JSON</button><button>SRT</button
+              ><button>VTT</button>
+            </div>
+          </div>
+        </div>
+        <div id="empty" class="empty">
+          <span data-icon="captions"></span>Os trechos vão aparecer aqui após a
+          análise.
+        </div>
+        <div id="review" hidden>
+          São hipóteses visuais. Clique no horário para rever o trecho. As
+          palavras sublinhadas variam entre as alternativas.
+        </div>
+        <div id="rows"></div>
+      </section>
+      <footer>
+        Use gravações próprias ou autorizadas. A leitura labial pode errar mesmo
+        com uma imagem nítida.
+      </footer>
+    </main>
+    <dialog id="dialog">
+      <div class="labelrow">
+        <h2>Sobre os modelos</h2>
+        <button
+          id="close"
+          aria-label="Fechar"
+          class="ghost"
+          data-icon="x"
+        ></button>
+      </div>
+      <p id="machine"></p>
+      <h3>Português experimental</h3>
+      <p>
+        O CMU-MOSEAS PT lê caracteres em português. Não há uma taxa de acerto
+        validada para português brasileiro. O modelo de língua opcional só muda
+        a ordem das hipóteses visuais já geradas.
+      </p>
+      <h3>Inglês</h3>
+      <p>
+        O modo rápido usa Auto-AVSR INT8 com CTC em CPU. Os demais usam o modelo
+        completo com atenção, quando instalado. A busca ampliada considera mais
+        alternativas e pode errar mais.
+      </p>
+      <p id="inventory"></p>
+      <h3>Como interpretar</h3>
+      <p>
+        Somente recortes da região da boca chegam ao reconhecedor. “Incerto”
+        sinaliza limitações de imagem, idioma ou divergências. “Ilegível” indica
+        abstenção. A saída de CTC é outra leitura do mesmo modelo, sem o
+        decodificador de atenção. Nenhuma delas comprova o que foi dito.
+      </p>
+      <p>
+        O processamento ocorre nesta máquina, sem usar áudio ou legendas. Evite
+        textos sobre a boca, cortes de câmera e rostos se cruzando. Use
+        <b>Apagar sessão</b> para excluir a cópia local e os resultados.
+      </p>
+      <p>
+        Uso para pesquisa individual e estudo privado, sujeito aos termos dos
+        pesos e dos dados de origem.
+      </p>
+    </dialog>
+  </body>
+</html>

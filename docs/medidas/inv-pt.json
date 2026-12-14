@@ -1,0 +1,31 @@
+{
+  "language": "pt",
+  "profile": "balanced",
+  "variants": {
+    "silent": {
+      "roi": "e1c5890fdb978f5bfba0f9ffb52f4b7c569c435f3d17806b4abcebd8073e8322",
+      "answer": "ea721f277c47572755d2dae70158466dd9359b87e2122f41fbcc7c4d765f2510",
+      "segments": 1
+    },
+    "a440": {
+      "roi": "e1c5890fdb978f5bfba0f9ffb52f4b7c569c435f3d17806b4abcebd8073e8322",
+      "answer": "ea721f277c47572755d2dae70158466dd9359b87e2122f41fbcc7c4d765f2510",
+      "segments": 1
+    },
+    "a913": {
+      "roi": "e1c5890fdb978f5bfba0f9ffb52f4b7c569c435f3d17806b4abcebd8073e8322",
+      "answer": "ea721f277c47572755d2dae70158466dd9359b87e2122f41fbcc7c4d765f2510",
+      "segments": 1
+    },
+    "sub_and_tags": {
+      "roi": "e1c5890fdb978f5bfba0f9ffb52f4b7c569c435f3d17806b4abcebd8073e8322",
+      "answer": "ea721f277c47572755d2dae70158466dd9359b87e2122f41fbcc7c4d765f2510",
+      "segments": 1
+    },
+    "all": {
+      "roi": "e1c5890fdb978f5bfba0f9ffb52f4b7c569c435f3d17806b4abcebd8073e8322",
+      "answer": "ea721f277c47572755d2dae70158466dd9359b87e2122f41fbcc7c4d765f2510",
+      "segments": 1
+    }
+  }
+}
